@@ -1,0 +1,34 @@
+# Robots.txt for Powerfull Boy E-commerce
+# https://powerfullboy.com
+
+# Allow all crawlers
+User-agent: *
+
+# Allow all pages
+Allow: /
+
+# Block API endpoints from indexing
+Disallow: /api/
+Disallow: /api/*
+
+# Block admin/private areas (if any)
+Disallow: /admin/
+Disallow: /private/
+
+# Block development files
+Disallow: /.env
+Disallow: /.env.example
+Disallow: /node_modules/
+Disallow: /.git/
+
+# Block configuration files
+Disallow: /config/
+Disallow: /middleware/
+Disallow: /routes/
+Disallow: /scripts/
+
+# Sitemap location
+Sitemap: https://powerfullboy.com/sitemap.xml
+
+# Crawl-delay (optional - be nice to servers)
+Crawl-delay: 1
